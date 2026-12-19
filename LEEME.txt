@@ -1,6 +1,0 @@
-PORTAFOLIO MARIALY OCHOA
-Abre index.html para iniciar el sitio.
-La pestaña activa cambia al color del fondo de cada página.
-El logo del encabezado fue ampliado.
-Se actualizaron los iconos de Instagram y Facebook con los archivos proporcionados.
-Mantén styles.css y la carpeta assets junto a los archivos HTML.
